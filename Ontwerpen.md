@@ -1,5 +1,8 @@
 Dit is de design van de mobile versie:
 
+Ik besliste om voor mobile first te gaan en ik heb een mobiele versie van de website die ik voor de opdrachtgever moet bouwen geschetst.
+Ik heb de pseudo-code in HTML er bij geschreven, waar de carousel en de modal moet komen staan.
+
 ![image](https://user-images.githubusercontent.com/81859699/212282203-536eb0c6-1e07-48d2-a808-f9f870ec6eb7.png)
 
 
